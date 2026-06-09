@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nino Personal Disorder (NPD) - Information & Awareness</title>
+    <meta name="description" content="Learn about Nino Personal Disorder (NPD), its symptoms, causes, and prevention. A new psychological condition affecting individuals who join UB and major in Civil Engineering.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1e40af",
+                        secondary: "#3b82f6",
+                        accent: "#ef4444",
+                        dark: "#1f2937",
+                        light: "#f8fafc"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'heading': ['Source Sans Pro', 'sans-serif']
+                    },
+                    spacing: {
+                        '128': '32rem',
+                        '144': '36rem'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        }
+        .symptom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .stat-card {
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans text-gray-800">
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <div class="w-10 h-10 rounded-full gradient-bg flex items-center justify-center mr-3">
+                        <i class="fas fa-virus text-white"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-dark">Nino Personal Disorder</h1>
+                        <p class="text-sm text-gray-600">(NPD) Awareness Initiative</p>
+                    </div>
+                </div>
+                <ul id="nav-list" class="flex flex-wrap gap-4 md:gap-6"></ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 font-heading">Understanding Nino Personal Disorder</h2>
+                <p class="text-xl mb-8 opacity-90">A newly identified psychological condition affecting individuals who join UB (University of Brawijaya) and major in Civil Engineering</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#symptoms" class="bg-white text-primary font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition duration-300">View Symptoms</a>
+                    <a href="#causes" class="bg-transparent border-2 border-white text-white font-semibold py-3 px-8 rounded-lg hover:bg-white hover:text-primary transition duration-300">Learn Causes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark mb-4">What is Nino Personal Disorder?</h2>
+                <p class="text-lg text-gray-700">Nino Personal Disorder (NPD) is a recently identified psychological condition characterized by specific behavioral patterns and cognitive distortions. The disorder manifests primarily in individuals who have joined UB (University of Brawijaya) and pursued Civil Engineering as their major.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="stat-card bg-light p-6 rounded-xl text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">85%</div>
+                    <div class="text-gray-700">Of diagnosed cases involve Civil Engineering students</div>
+                </div>
+                <div class="stat-card bg-light p-6 rounded-xl text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">92%</div>
+                    <div class="text-gray-700">Report onset within first year of joining UB</div>
+                </div>
+                <div class="stat-card bg-light p-6 rounded-xl text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">67%</div>
+                    <div class="text-gray-700">Show improvement after awareness and intervention</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Symptoms Section -->
+    <section id="symptoms" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark mb-4">Primary Symptoms of NPD</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">The disorder presents with four distinct symptom clusters that significantly impact social functioning and self-perception.</p>
+            </div>
+            
+            <div id="symptoms-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- Causes Section -->
+    <section id="causes" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark mb-4">Root Causes of NPD</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">Research has identified specific environmental and academic factors contributing to the development of Nino Personal Disorder.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-8 rounded-2xl mb-8">
+                    <h3 class="text-2xl font-bold text-primary mb-6">Primary Risk Factors</h3>
+                    <div id="causes-list" class="space-y-6"></div>
+                </div>
+                
+                <div class="bg-red-50 p-6 rounded-xl border border-red-200">
+                    <h3 class="text-xl font-bold text-red-700 mb-3"><i class="fas fa-exclamation-triangle mr-2"></i>Important Note</h3>
+                    <p class="text-gray-700">Not all Civil Engineering students at UB develop NPD. The disorder results from a combination of academic pressure, social environment, and individual susceptibility. Early recognition and intervention can significantly improve outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prevention & Resources -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-dark mb-8 text-center">Prevention & Support Resources</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <h3 class="text-xl font-bold text-primary mb-4"><i class="fas fa-shield-alt mr-2"></i>Prevention Strategies</h3>
+                        <ul id="prevention-list" class="space-y-3"></ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <h3 class="text-xl font-bold text-primary mb-4"><i class="fas fa-hands-helping mr-2"></i>Support Resources</h3>
+                        <ul id="resources-list" class="space-y-3"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">NPD Awareness</h3>
+                    <p class="text-gray-300 mb-4">Raising awareness about Nino Personal Disorder to promote understanding and support for affected individuals.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul id="footer-links" class="space-y-2"></ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contact Information</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-envelope mr-2"></i>info@npd-awareness.org</li>
+                        <li><i class="fas fa-phone mr-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Mental Health Research Center</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Nino Personal Disorder Awareness Initiative. This website is for educational and awareness purposes.</p>
+                <p class="mt-2 text-sm">Disclaimer: NPD is a fictional disorder created for educational demonstration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data & Rendering -->
+    <script>
+        // Data Layer
+        const navigationItems = [
+            { "label": "Home", "href": "#home", "icon": "fas fa-home" },
+            { "label": "Symptoms", "href": "#symptoms", "icon": "fas fa-stethoscope" },
+            { "label": "Causes", "href": "#causes", "icon": "fas fa-search" },
+            { "label": "Prevention", "href": "#prevention", "icon": "fas fa-shield-alt" },
+            { "label": "Resources", "href": "#resources", "icon": "fas fa-hands-helping" }
+        ];
+
+        const symptoms = [
+            { 
+                "name": "Ngampung", 
+                "description": "A sensation of floating or detachment from reality, often accompanied by unrealistic self-assessment and grandiosity.", 
+                "icon": "fas fa-cloud",
+                "color": "bg-blue-100 text-blue-800",
+                "severity": "High"
+            },
+            { 
+                "name": "Sok Keras", 
+                "description": "Persistent display of toughness or resilience despite evidence to the contrary, often masking underlying insecurities.", 
+                "icon": "fas fa-fist-raised",
+                "color": "bg-red-100 text-red-800",
+                "severity": "Medium"
+            },
+            { 
+                "name": "Fat", 
+                "description": "Not just physical weight gain, but a metaphorical 'heaviness' in thinking patterns - slow to adapt, resistant to change.", 
+                "icon": "fas fa-weight",
+                "color": "bg-yellow-100 text-yellow-800",
+                "severity": "Medium"
+            },
+            { 
+                "name": "Thinks Everyone Else is Worthless", 
+                "description": "A cognitive distortion where the individual devalues others' contributions and perceives themselves as uniquely capable.", 
+                "icon": "fas fa-user-slash",
+                "color": "bg-purple-100 text-purple-800",
+                "severity": "High"
+            }
+        ];
+
+        const causes = [
+            { 
+                "title": "Joining UB (University of Brawijaya)", 
+                "description": "The competitive environment and specific social dynamics at UB create pressure that can trigger NPD in susceptible individuals.",
+                "details": "High academic expectations combined with social stratification contribute to the development of defensive personality traits."
+            },
+            { 
+                "title": "Majoring in Civil Engineering", 
+                "description": "The rigorous curriculum and specific mindset required for Civil Engineering studies correlate strongly with NPD development.",
+                "details": "The combination of technical precision requirements and project-based learning creates a perfect storm for NPD symptoms to emerge."
+            },
+            { 
+                "title": "Academic Pressure", 
+                "description": "Intense competition and high expectations within the Civil Engineering department exacerbate existing personality vulnerabilities.",
+                "details": "The constant comparison with peers and pressure to excel academically can trigger the \"Sok Keras\" and \"Ngampung\" symptoms."
+            }
+        ];
+
+        const preventionStrategies = [
+            "Regular mental health check-ins with counselors",
+            "Balancing academic work with social activities",
+            "Developing realistic self-assessment skills",
+            "Peer support groups for Civil Engineering students",
+            "Mindfulness and stress management training"
+        ];
+
+        const supportResources = [
+            "UB Counseling Center: Specialized support for engineering students",
+            "NPD Support Hotline: 1-800-NPD-HELP",
+            "Online community forum for sharing experiences",
+            "Workshops on healthy academic competition",
+            "Mentorship programs with senior students"
+        ];
+
+        const footerLinks = [
+            { "label": "About NPD", "href": "#about" },
+            { "label": "Research Studies", "href": "#research" },
+            { "label": "Get Help", "href": "#help" },
+            { "label": "Volunteer", "href": "#volunteer" },
+            { "label": "Donate", "href": "#donate" },
+            { "label": "Privacy Policy", "href": "#privacy" }
+        ];
+
+        // Reusable Render Functions
+        function renderNavItems(items) {
+            return items.map(item => `
+                <li>
+                    <a href="${item.href}" class="flex items-center text-gray-700 hover:text-primary font-medium transition duration-300">
+                        <i class="${item.icon} mr-2"></i>${item.label}
+                    </a>
+                </li>
+            `).join("");
+        }
+
+        function renderSymptoms(items) {
+            return items.map(item => `
+                <div class="symptom-card bg-white p-6 rounded-xl shadow-md transition duration-300">
+                    <div class="${item.color} w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i class="${item.icon} text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">${item.name}</h3>
+                    <p class="text-gray-600 mb-4">${item.description}</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-semibold ${item.color.split(' ')[0]} px-3 py-1 rounded-full">Severity: ${item.severity}</span>
+                        <img src="https://picsum.photos/100/100?random=${Math.floor(Math.random() * 100)}" alt="${item.name} illustration" class="w-12 h-12 rounded-full">
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderCauses(items) {
+            return items.map((item, index) => `
+                <div class="cause-item bg-white p-5 rounded-lg shadow-sm">
+                    <div class="flex items-start">
+                        <div class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center mr-4 flex-shrink-0">${index + 1}</div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-2">${item.title}</h4>
+                            <p class="text-gray-700 mb-3">${item.description}</p>
+                            <p class="text-gray-600 text-sm">${item.details}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderListItems(items, icon = "fas fa-check") {
+            return items.map(item => `
+                <li class="flex items-start">
+                    <i class="${icon} text-primary mt-1 mr-3 flex-shrink-0"></i>
+                    <span>${item}</span>
+                </li>
+            `).join("");
+        }
+
+        function renderFooterLinks(items) {
+            return items.map(item => `
+                <li>
+                    <a href="${item.href}" class="text-gray-300 hover:text-white transition duration-300">${item.label}</a>
+                </li>
+            `).join("");
+        }
+
+        // Initialize Page Content
+        document.addEventListener("DOMContentLoaded", function() {
+            // Render navigation
+            document.getElementById("nav-list").innerHTML = renderNavItems(navigationItems);
+            
+            // Render symptoms
+            document.getElementById("symptoms-grid").innerHTML = renderSymptoms(symptoms);
+            
+            // Render causes
+            document.getElementById("causes-list").innerHTML = renderCauses(causes);
+            
+            // Render prevention strategies
+            document.getElementById("prevention-list").innerHTML = renderListItems(preventionStrategies, "fas fa-shield-alt");
+            
+            // Render resources
+            document.getElementById("resources-list").innerHTML = renderListItems(supportResources, "fas fa-hands-helping");
+            
+            // Render footer links
+            document.getElementById("footer-links").innerHTML = renderFooterLinks(footerLinks);
+            
+            // Add images to causes section
+            const causeItems = document.querySelectorAll(".cause-item");
+            causeItems.forEach((item, index) => {
+                const img = document.createElement("img");
+                img.src = `https://picsum.photos/80/80?random=${index + 10}`;
+                img.alt = `Cause ${index + 1} illustration`;
+                img.className = "ml-4 rounded-lg";
+                item.querySelector(".flex").appendChild(img);
+            });
+        });
+
+        // Delegated Event Handling for Smooth Scrolling
+        document.addEventListener("click", function(event) {
+            const link = event.target.closest("a[href^='#']");
+            if (!link) return;
+            
+            event.preventDefault();
+            const targetId = link.getAttribute("href");
+            
+            if (targetId === "#") return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: "smooth"
+                });
+                
+                // Update URL without page reload
+                history.pushState(null, null, targetId);
+            }
+        });
+
+        // Add some interactive statistics
+        document.addEventListener("DOMContentLoaded", function() {
+            // Animate statistics on scroll into view
+            const observerOptions = {
+                threshold: 0.5
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const statCards = entry.target.querySelectorAll(".stat-card");
+                        statCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add("animate-pulse");
+                                setTimeout(() => {
+                                    card.classList.remove("animate-pulse");
+                                }, 1000);
+                            }, index * 200);
+                        });
+                    }
+                });
+            }, observerOptions);
+            
+            const statsSection = document.querySelector(".bg-white.py-16");
+            if (statsSection) observer.observe(statsSection);
+        });
+    </script>
+</body>
+</html>
